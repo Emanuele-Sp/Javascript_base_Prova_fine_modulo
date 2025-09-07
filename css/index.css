@@ -1,0 +1,49 @@
+*{
+    box-sizing: border-box;
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;}
+
+body{
+    margin: 0; 
+    background-image: url(../immagini/sfondo.png);
+    font-size: 25px;
+    text-shadow: -1px 0 white, 0 1px white, 1px 0 white, 0 -1px white;
+}
+
+
+
+body > h1{
+    color: red;
+    text-align: center;
+    margin-top: 50px;
+}
+
+#start{
+    margin-top: 130px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+#start section{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-bottom: 50px;
+    color: red;
+}
+#start img{
+    width: 100%;
+    cursor: pointer;
+    border-radius: 5%;
+    transition: all 0.5s ease-in-out;
+    -webkit-box-shadow: 0px 0px 27px 24px rgba(0,0,0,0.75);
+    -moz-box-shadow: 0px 0px 27px 24px rgba(0,0,0,0.75);
+    box-shadow: 0px 0px 27px 24px rgba(0,0,0,0.75);}
+
+#start img:hover{
+    -webkit-box-shadow: 0px 0px 27px 24px rgb(89, 116, 180);
+    transform: scale(1.05);}
+

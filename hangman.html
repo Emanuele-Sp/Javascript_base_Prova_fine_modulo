@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/hangman.css">
+    <script src="script/hangman.js" defer></script>
+    <title>L'impiccato</title>
+</head>
+<body>
+    <div class="game">
+        <div id="hangman-container">
+            <div id="hangman" class="hangman">
+                <img src="immagini/hangman/hangman-0.svg" alt="">
+            </div>
+        </div>
+    
+       <div id="word-container">
+        <section class="hide "></section>
+       </div>
+       <div id="guessed-letters">Lettere scelte: </div>
+       <div id="alphabet-container"></div>
+       <button id="reset-button">Scegli un'altra parola</button>
+    </div>
+
+    <span id="stop-game"></span>
+</body>
+</html>
